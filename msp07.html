@@ -2,14 +2,14 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Movespeed MSP07 — тонкий повербанк 5000 мАч на магните</title>
 <meta name="description" content="Тонкий повербанк Movespeed MSP07: 5000 мАч, 9,8 мм, на магните до 7,5 Вт и USB-C до 18 Вт. Знак CCC для рейсов по Китаю. Характеристики и сравнение.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "Movespeed MSP07", "model": "MSP07", "brand": {"@type": "Brand", "name": "Movespeed"}, "description": "Тонкий повербанк Movespeed MSP07: 5000 мАч, 9,8 мм, на магните до 7,5 Вт и USB-C до 18 Вт. Знак CCC для рейсов по Китаю. Характеристики и сравнение.", "image": ["https://evgeniipe.github.io/movespeed-site/assets/msp07/gallery/front-silver.webp", "https://evgeniipe.github.io/movespeed-site/assets/msp07/gallery/back-white.webp", "https://evgeniipe.github.io/movespeed-site/assets/msp07/gallery/back-grey.webp", "https://evgeniipe.github.io/movespeed-site/assets/msp07/gallery/angle-white.webp", "https://evgeniipe.github.io/movespeed-site/assets/msp07/gallery/edge-hand.webp", "https://evgeniipe.github.io/movespeed-site/assets/msp07/gallery/on-iphone.webp"], "url": "https://evgeniipe.github.io/movespeed-site/msp07.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://evgeniipe.github.io/movespeed-site/"}, {"@type": "ListItem", "position": 2, "name": "Аккумуляторы", "item": "https://evgeniipe.github.io/movespeed-site/#s4"}, {"@type": "ListItem", "position": 3, "name": "MSP07", "item": "https://evgeniipe.github.io/movespeed-site/msp07.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "Movespeed MSP07", "model": "MSP07", "brand": {"@type": "Brand", "name": "Movespeed"}, "description": "Тонкий повербанк Movespeed MSP07: 5000 мАч, 9,8 мм, на магните до 7,5 Вт и USB-C до 18 Вт. Знак CCC для рейсов по Китаю. Характеристики и сравнение.", "image": ["https://movespeed.pw/assets/msp07/gallery/front-silver.webp", "https://movespeed.pw/assets/msp07/gallery/back-white.webp", "https://movespeed.pw/assets/msp07/gallery/back-grey.webp", "https://movespeed.pw/assets/msp07/gallery/angle-white.webp", "https://movespeed.pw/assets/msp07/gallery/edge-hand.webp", "https://movespeed.pw/assets/msp07/gallery/on-iphone.webp"], "url": "https://movespeed.pw/msp07.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://movespeed.pw/"}, {"@type": "ListItem", "position": 2, "name": "Аккумуляторы", "item": "https://movespeed.pw/#s4"}, {"@type": "ListItem", "position": 3, "name": "MSP07", "item": "https://movespeed.pw/msp07.html"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <!-- augmented-ui 2.0.0 (BSD-2): срезы карточек 03 с рамкой вдоль среза; выбран вариант B пробы aug-card-probe [В 19.11: «вот такой вариант попробуем B»] -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/augmented-ui@2.0.0/augmented-ui.min.css"
       integrity="sha384-AwggZlPSUmI5legYzInsBEfKSXK/tsAZalUjV52u/ttb2R7i6pprcWAm8VWPBnWy" crossorigin="anonymous">
 <style>
-/* Собрано tools/build-product.py: стили главной (index.html) + страница модели (product-msp07-src-2026-11-27.html); править источники и пересобирать. */
+/* Собрано tools/build-product.py: стили главной (index.html) + общие стили страниц моделей (product-base-2026-11-28.css), данные — models/msp07.json; править источники и пересобирать. */
 
 /* Собрано tools/build-home.py из docs/analysis/hero-b-2026-11-18.html (.hs) и docs/analysis/blocks-greybox-2026-11-19.html (.gb); править источники и пересобирать. */
 :root{--bg:#060a17;--panel:#0b1226;--line:rgba(208,228,253,.14);--fg:#e8eefc;--mut:#8b97b3;--acc:#00a1e9;--pad:max(32px,calc((100% - 1376px)/2))}*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}body{container-type:inline-size}:root{--bg:#060a17;--panel:#0b1226;--line:rgba(208,228,253,.14);--fg:#e8eefc;--mut:#8b97b3;--acc:#00a1e9;--pad:max(32px,calc((100% - 1376px)/2));
@@ -432,7 +432,11 @@ const BATS=
 </script>
 <script>
 (()=>{
-  // страница модели MSP07: галерея, цвет, сравнение, строка разделов; карточки «Другие модели» — BATS/batCard главной
+  const D={"name":"Movespeed MSP07","model":"MSP07","color":"Серебристый","colors":[["Серый","#5b6170","grey"],["Белый","#d9dde3","white"],["Серебристый","#aeb4be","silver"]],"gallery":{"dir":"assets/msp07/gallery/","items":[{"t":"спереди","col":1,"w":1},{"t":"сзади, белый","f":"back-white","w":1},{"t":"сзади, серый","f":"back-grey","w":1},{"t":"вполоборота","f":"angle-white","w":1},{"t":"торец в руке","f":"edge-hand","w":1},{"t":"на iPhone","f":"on-iphone","w":1},{"t":"зарядка на магните","f":"magnetic"},{"t":"зарядка по проводу","f":"wired"},{"t":"тонкий — в руке","f":"thin-hand"},{"t":"в городе","f":"city-walk"},{"t":"ночная зарядка","f":"night"},{"t":"в снегу","f":"snow"},{"t":"в пустыне","f":"desert"},{"t":"батарея","f":"cell","fit":"contain"},{"t":"на телефоне и батарея","f":"key-visual"},{"t":"коробка и комплект","f":"package"}]},"videos":[],"compare_with":"MSP08"};
+  const M=[{"n":"MSP07","ft":"Тонкий — 9,8 мм","cap":"5 000","pow":"18","wh":"18,5","mag":1,"ccc":1,"fly":1,"col":"Grey · White · Silver"},{"n":"MSP08","ft":"Не боится повреждений","cap":"10 000","pow":"22,5","wh":"37","mag":1,"ccc":1,"fly":1,"col":"Grey · Silver · White"},{"n":"MSP16","ft":"Встроенный кабель USB-C","cap":"10 000","pow":"15","wh":"38,5","mag":1,"ccc":1,"fly":1,"col":"Blue · White"},{"n":"S20 Plus","ft":"Ноутбук — USB-C 45 Вт","cap":"20 000","pow":"45","wh":"77","mag":1,"ccc":1,"fly":1,"col":"Grey"},{"n":"YSPBS05","ft":"MagSafe Qi 15 Вт","cap":"5 000","pow":"20","wh":null,"mag":1,"ccc":1,"fly":null,"col":"Grey · Silver"},{"n":"YSPBS10","ft":"MagSafe Qi 15 Вт","cap":"10 000","pow":"20","wh":null,"mag":1,"ccc":1,"fly":null,"col":"Grey · Silver"},{"n":"MSP17-EU","ft":"Вилка 220 В в корпусе","cap":"10 000","pow":"22,5","wh":"38,5","mag":0,"ccc":0,"fly":1,"col":"Grey"},{"n":"MSP03","ft":"Подставка · Qi2 15 Вт","cap":"10 000","pow":"30","wh":null,"mag":1,"ccc":0,"fly":null,"col":"White · Black"},{"n":"YSPBQ10","ft":"Power Delivery 3.0 на 20 Вт","cap":"10 000","pow":"20","wh":null,"mag":0,"ccc":0,"fly":null,"col":"Green · Pink · White · Yellow"},{"n":"M25 pro","ft":null,"cap":"25 000","pow":"145","wh":"92,5","mag":0,"ccc":0,"fly":1,"col":"Grey"}];
+  // Общий скрипт страниц моделей (шаблон А «Паспорт»): галерея, цвет, окно видео, сравнение, «Другие модели», строка разделов.
+  // Данные выше — tools/build-product.py: D — из docs/analysis/models/<модель>.json (имя, галерея, цвета, ролики), M — models/compare.json.
+  // Разметка <main> страницы рисуется сборщиком из тех же данных; скрипт ничего не рисует при загрузке, кроме сравнения и карточек.
   const pad=i=>String(i+1).padStart(2,'0');
   const pg=document.querySelector('.pd');
   // полоса шапки сайта: когда закреплённая шапка показана, строка разделов и колонка паспорта встают под неё
@@ -443,29 +447,27 @@ const BATS=
   // галерея [В 27.11: «фото вырезанные из png и сналача сам товара во всех ракурсах на белом фото потом фото изображения если их много добавляем слайдер»];
   // видео модели [В 27.11: «кнопка видео где то оно будет а где то нет»; 28.11: «да, сделай заготовку под видео» → «надо чтобы видео кнопка всегда была видна …
   // и ведео у меня же еще и нексколько может быть» → «На главном фото» · «Вкладки в окне видео»]:
-  // VIDEOS=[] — кнопки нет; иначе на главном фото кнопка «▶ Видео» (при нескольких — «▶ Видео · N») открывает окно поверх страницы
+  // D.videos=[] — кнопки нет; иначе на главном фото кнопка «▶ Видео» (при нескольких — «▶ Видео · N») открывает окно поверх страницы
   // [«Окно поверх страницы»]: ролик 16:9 без звука, с кнопками ролика; при нескольких — вкладки в строке окна; ✕, Esc, клик по подложке — закрыть и пауза.
-  // Ролик: {t:'Название вкладки', src:'assets/<модель>/video/<файл>.mp4', poster?:'….webp'}. У MSP07 видео пока нет [В 27.11: «Пока без видео»].
-  const VIDEOS=[];
-  const GP='assets/msp07/gallery/', COLF={'Серый':'grey','Белый':'white','Серебристый':'silver'};
-  const GAL=[{t:'спереди',col:1,w:1},{t:'сзади, белый',f:'back-white',w:1},{t:'сзади, серый',f:'back-grey',w:1},{t:'вполоборота',f:'angle-white',w:1},{t:'торец в руке',f:'edge-hand',w:1},{t:'на iPhone',f:'on-iphone',w:1},
-    {t:'зарядка на магните',f:'magnetic'},{t:'зарядка по проводу',f:'wired'},{t:'тонкий — в руке',f:'thin-hand'},{t:'в городе',f:'city-walk'},{t:'ночная зарядка',f:'night'},{t:'в снегу',f:'snow'},{t:'в пустыне',f:'desert'},
-    {t:'батарея',f:'cell',fit:'contain'},{t:'на телефоне и батарея',f:'key-visual'},{t:'коробка и комплект',f:'package'}];
-  let gcol='Серебристый', gcur=0;
+  // Ролик: {t:'Название вкладки', src:'assets/<модель>/video/<файл>.mp4', poster?:'….webp'}.
+  const VIDEOS=D.videos;
+  const GP=D.gallery.dir, COLF=Object.fromEntries(D.colors.map(c=>[c[0],c[2]]));
+  const GAL=D.gallery.items;
+  let gcol=D.color, gcur=0;
   const gfile=g=>g.col?'front-'+COLF[gcol]:g.f;
-  const galt=g=>g.col?`Movespeed MSP07, ${gcol.toLowerCase()}, спереди`:`Movespeed MSP07 — ${g.t}`;
+  const galt=g=>g.col?`${D.name}, ${gcol.toLowerCase()}, спереди`:`${D.name} — ${g.t}`;
   const gpic=(g,main)=>`<div class="gp${g.w?' wb':''}"><img src="${GP}${gfile(g)}${main?'':'-th'}.webp" alt="${main?galt(g):''}" style="object-fit:${g.w||g.fit==='contain'?'contain':'cover'}"${main?'':' loading="lazy"'}></div>`;
   const N=GAL.length, th=pg.querySelector('.gal .th'), main=pg.querySelector('.gal .main');
   const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');   // название вкладки — текстом, не разметкой
   if(VIDEOS.length){
     main.insertAdjacentHTML('beforeend',`<button type="button" class="gvb mono" aria-haspopup="dialog">▶ Видео${VIDEOS.length>1?' · '+VIDEOS.length:''}</button>`);
-    pg.insertAdjacentHTML('beforeend',`<dialog class="vdlg" aria-label="Видео Movespeed MSP07"><div class="h"><span class="t mono">Видео · MSP07</span>`+
+    pg.insertAdjacentHTML('beforeend',`<dialog class="vdlg" aria-label="Видео ${esc(D.name)}"><div class="h"><span class="t mono">Видео · ${esc(D.model)}</span>`+
       `<div class="tabs" role="tablist" aria-label="Ролики">${VIDEOS.length>1?VIDEOS.map((x,k)=>`<button type="button" role="tab" data-vi="${k}" aria-selected="${!k}">${esc(x.t)}</button>`).join(''):''}</div>`+
       `<button class="x" type="button" aria-label="Закрыть">✕</button></div><video controls muted playsinline preload="none"></video></dialog>`);
     const dlg=pg.querySelector('.vdlg'),v=dlg.querySelector('video');let vcur=0;
     const vshow=k=>{vcur=k;const x=VIDEOS[k];
       if(v.getAttribute('src')!==x.src){v.setAttribute('src',x.src);if(x.poster)v.setAttribute('poster',x.poster);else v.removeAttribute('poster')}
-      v.setAttribute('aria-label','Видео Movespeed MSP07 — '+x.t);dlg.querySelectorAll('.tabs button').forEach((b,j)=>b.setAttribute('aria-selected',j===k));v.play().catch(()=>{})};
+      v.setAttribute('aria-label','Видео '+D.name+' — '+x.t);dlg.querySelectorAll('.tabs button').forEach((b,j)=>b.setAttribute('aria-selected',j===k));v.play().catch(()=>{})};
     main.querySelector('.gvb').onclick=()=>{dlg.showModal();vshow(vcur)};
     dlg.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>vshow(+b.dataset.vi));
     dlg.querySelector('.x').onclick=()=>dlg.close();
@@ -483,30 +485,18 @@ const BATS=
   pg.querySelectorAll('.gal [data-ts]').forEach(b=>b.onclick=()=>th.scrollBy({left:+b.dataset.ts*th.clientWidth*.8,behavior:'smooth'}));
   main.tabIndex=0;main.onkeydown=e=>{if(e.key==='ArrowRight')gshow(gcur+1);if(e.key==='ArrowLeft')gshow(gcur-1)};
 
-  // цвет: кружок меняет подпись и фото «спереди»
+  // цвет: кружок меняет подпись и фото «спереди» (первая миниатюра — фото «спереди» по цвету: col:1)
   pg.querySelectorAll('.sw button').forEach(b=>b.onclick=()=>{pg.querySelectorAll('.sw button').forEach(x=>x.setAttribute('aria-pressed',x===b));
     pg.querySelector('#cn').textContent=b.dataset.c;gcol=b.dataset.c;const t0=th.querySelector('[data-g="0"]');t0.innerHTML=gpic(GAL[0],0);t0.title=gcol;
     if(gcur===0)gshow(0,false)});
 
-  // сравнение: MSP07 | выбранная; одинаковые строки тусклые, можно скрыть. Числа — как на стенде (BATS главной, avalonica); фото — BATS
-  const M=[
-    {n:'MSP07',ft:'Тонкий — 9,8 мм',cap:'5 000',pow:'18',wh:'18,5',mag:1,ccc:1,fly:1,col:'Grey · White · Silver'},
-    {n:'MSP08',ft:'Не боится повреждений',cap:'10 000',pow:'22,5',wh:'37',mag:1,ccc:1,fly:1,col:'Grey · Silver · White'},
-    {n:'MSP16',ft:'Встроенный кабель USB-C',cap:'10 000',pow:'15',wh:'38,5',mag:1,ccc:1,fly:1,col:'Blue · White'},
-    {n:'S20 Plus',ft:'Ноутбук — USB-C 45 Вт',cap:'20 000',pow:'45',wh:'77',mag:1,ccc:1,fly:1,col:'Grey'},
-    {n:'YSPBS05',ft:'MagSafe Qi 15 Вт',cap:'5 000',pow:'20',wh:null,mag:1,ccc:1,fly:null,col:'Grey · Silver'},
-    {n:'YSPBS10',ft:'MagSafe Qi 15 Вт',cap:'10 000',pow:'20',wh:null,mag:1,ccc:1,fly:null,col:'Grey · Silver'},
-    {n:'MSP17-EU',ft:'Вилка 220 В в корпусе',cap:'10 000',pow:'22,5',wh:'38,5',mag:0,ccc:0,fly:1,col:'Grey'},
-    {n:'MSP03',ft:'Подставка · Qi2 15 Вт',cap:'10 000',pow:'30',wh:null,mag:1,ccc:0,fly:null,col:'White · Black'},
-    {n:'YSPBQ10',ft:'Power Delivery 3.0 на 20 Вт',cap:'10 000',pow:'20',wh:null,mag:0,ccc:0,fly:null,col:'Green · Pink · White · Yellow'},
-    {n:'M25 pro',ft:null,cap:'25 000',pow:'145',wh:'92,5',mag:0,ccc:0,fly:1,col:'Grey'}
-  ];
-  const ME=M[0];
+  // сравнение: своя модель | выбранная; одинаковые строки тусклые, можно скрыть. Кнопки data-m — номер модели в M; фото — BATS главной
+  const ME=M.find(m=>m.n===D.model);
   const yn=v=>v===1?'да':v===0?'нет':'—';
   const ROWS=[['Ёмкость, мАч','cap'],['Мощность, Вт','pow'],['Энергия, Вт·ч','wh'],['Особенность','ft'],['На магните (MagSafe)','mag',yn],['Знак CCC','ccc',yn],['В самолёт','fly',v=>v?'да, меньше 100 Вт·ч':'—'],['Цвета','col']];
   const val=(m,[_,k,f])=>f?f(m[k]):(m[k]??'—');
   const pic=n=>{const b=typeof BATS!=='undefined'&&BATS.find(x=>x.n===n);return b&&b.img?`<img src="${b.img}" alt="Movespeed ${n}" loading="lazy">`:''};
-  const root=pg.querySelector('#cmp'),diff=pg.querySelector('#diff');let j=1;
+  const root=pg.querySelector('#cmp'),diff=pg.querySelector('#diff');let j=M.findIndex(m=>m.n===D.compare_with);
   const fill=()=>{const o=M[j];root.innerHTML=`<div class="row hd"><span class="l mono">Модель</span><span><div class="ph-box cut">${pic(ME.n)}</div><b>${ME.n}</b></span><span><div class="ph-box cut">${pic(o.n)}</div><b>${o.n}</b></span></div>`+
       ROWS.map(r=>{const a=val(ME,r),b=val(o,r),key=s=>r[1]==='col'?String(s).split(' · ').sort().join():s;return `<div class="row${key(a)===key(b)?' same':''}"><span class="l">${r[0]}</span><span>${a}</span><span>${b}</span></div>`}).join('');
     root.querySelectorAll('.row.same').forEach(r=>r.classList.toggle('hide',diff.checked))};
