@@ -589,7 +589,7 @@ const BATS=
    // 77 Вт·ч «заявлено»; Qi 15 Вт с магнитом, слова MagSafe на странице нет, но тег mag есть, как у MSP03 [В 26.11: «Добавить, имя „MagSafe“»]; цвет — Grey (адрес и заголовок; в характеристиках «Серебристый»). Фото — og:image, фон — tools/vcut.swift
    {n:'S20 Plus',ic:'pd',ft:'Ноутбук — USB-C 45&nbsp;Вт',a:'YSPBS20 Plus · Grey',cap:'20&nbsp;000',pow:'45',wh:'77',fly:true,tags:['laptop','mag','ccc'],real:1,img:'assets/s20-plus/s20-plus-grey.webp'},
    {n:'YSPBS05',page:'yspbs05.html',ic:'mag',ft:'MagSafe Qi&nbsp;15&nbsp;Вт',a:'Grey · Silver',cap:'5&nbsp;000',pow:'20',wh:'19,25',fly:true,tags:['5k','mag'],real:1,img:'assets/yspbs05/yspbs05-grey.webp'},
-   {n:'YSPBS10',ic:'mag',ft:'MagSafe Qi&nbsp;15&nbsp;Вт',a:'Grey · Silver',cap:'10&nbsp;000',pow:'20',wh:null,fly:null,tags:['10k','mag','ccc'],real:1,img:'assets/yspbs10/yspbs10-grey.webp'},
+   {n:'YSPBS10',page:'yspbs10.html',ic:'mag',ft:'MagSafe Qi&nbsp;15&nbsp;Вт',a:'Grey · Silver',cap:'10&nbsp;000',pow:'20',wh:'38,5',fly:true,tags:['10k','mag'],real:1,img:'assets/yspbs10/yspbs10-grey.webp'},
    {n:'MSP17-EU',ic:'plug',ft:'Вилка 220&nbsp;В в&nbsp;корпусе',a:'Grey',cap:'10&nbsp;000',pow:'22,5',wh:'38,5',fly:true,tags:['10k'],real:1,img:'assets/msp17-eu/msp17-eu.webp'},
    {n:'MSP03',ic:'stand',ft:'Подставка · Qi2&nbsp;15&nbsp;Вт',a:'White · Black',cap:'10&nbsp;000',pow:'30',wh:null,fly:null,tags:['10k','mag'],real:1,img:'assets/msp03/msp03-white.webp'},
    {n:'YSPBQ10',ic:'pd',ft:'Power Delivery 3.0 на&nbsp;20&nbsp;Вт',a:'Green · Pink · White · Yellow',cap:'10&nbsp;000',pow:'20',wh:null,fly:null,tags:['10k'],real:1,img:'assets/yspbq10/yspbq10-green.webp'}];
@@ -627,7 +627,7 @@ const BATS=
 
   // модели: [имя, ёмкость мАч, Вт·ч, CCC]; ёмкость и Вт·ч — avalonica.ru (как в 01–03), CCC — слово владельца
   // [В 26.11: «обновление получается что то что желтое это без ССС и м25 про остальное все с ССС» → «да, CCC у всех шести»]
-  const MODELS=[['MSP07',5000,18.5,1],['YSPBS05',5000,19.25,0],['MSP08',10000,37,1],['MSP16',10000,38.5,1],['YSPBS10',10000,38.5,1],['S20 Plus',20000,77,1],
+  const MODELS=[['MSP07',5000,18.5,1],['YSPBS05',5000,19.25,0],['MSP08',10000,37,1],['MSP16',10000,38.5,1],['YSPBS10',10000,38.5,0],['S20 Plus',20000,77,1],
                 ['MSP17 EU',10000,38.5,0],['MSP03',10000,38.5,0],['YSPBQ10',10000,36,0],['M25 pro',25000,92.5,0]];
   const CCC=MODELS.filter(m=>m[3]);
 
